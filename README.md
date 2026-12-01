@@ -4,19 +4,22 @@
 
 # Wanderable
 
-**Turn the photos you took into a trip you can revisit on a map.** Wanderable is a post-trip memory app built with Expo and React Native. Select photos from your library, reconstruct stops from their dates and locations, refine the resulting trip, and explore its highlights on an interactive map.
+Wanderable is a post-trip memory app built with React Native. it **turns the photos you took into a trip you can revisit on a map.**
 
-**Core flow:** Import → Reconstruct → Edit → View on map → Share. The map is the centerpiece; sharing is the product direction, while the current app focuses on importing, editing, and viewing trips.
+
+**Core flow:** Import → Reconstruct → Edit → View on map → Share. 
 
 ## Preview
+
+The trip map in motion (click to open the full-quality video with audio):
+
+[![Animated preview of the Wanderable trip map](docs/screenshots/trip-map-demo.gif)](docs/screenshots/viewTripDemoVideo.mp4)
 
 Screenshots from the companion Wanderable design/demo:
 
 | Trip library | Import photos | Trip map | Edit trip |
 | --- | --- | --- | --- |
 | <img src="docs/screenshots/homescreen.png" alt="Trip library with a globe and trip card" width="190" /> | <img src="docs/screenshots/importMedia.png" alt="Photo import screen" width="190" /> | <img src="docs/screenshots/viewtripcountry.png" alt="Map showing trip stops and highlight cards" width="190" /> | <img src="docs/screenshots/editTrip.png" alt="Trip title, dates and highlights editor" width="190" /> |
-
-**Walkthrough:** [Watch the trip-map demo (MP4, 4.6 MB)](docs/screenshots/viewTripDemoVideo.mp4).
 
 ## What works today
 
