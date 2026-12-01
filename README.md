@@ -11,8 +11,6 @@ Wanderable is a post-trip memory app built with React Native. it **turns the pho
 
 ## Preview
 
-The trip map in motion (click to open the full-quality video with audio):
-
 <div align="center">
 
 [![Animated preview of the Wanderable trip map](docs/screenshots/trip-map-demo.gif)](docs/screenshots/viewTripDemoVideo.mp4)
