@@ -1,6 +1,6 @@
+import * as ImagePicker from "expo-image-picker";
 import { router, useLocalSearchParams } from "expo-router";
 import { useEffect, useState } from "react";
-import * as ImagePicker from "expo-image-picker";
 import {
   ActivityIndicator,
   Alert,
@@ -96,7 +96,8 @@ export default function HighlightEditScreen() {
     setIsPickingPhotos(true);
 
     try {
-      const permission = await ImagePicker.requestMediaLibraryPermissionsAsync();
+      const permission =
+        await ImagePicker.requestMediaLibraryPermissionsAsync();
 
       if (!permission.granted) {
         Alert.alert(
@@ -111,7 +112,6 @@ export default function HighlightEditScreen() {
         exif: true,
         mediaTypes: ["images"],
         orderedSelection: true,
-        quality: 1,
         selectionLimit: 0,
       });
 
@@ -131,13 +131,18 @@ export default function HighlightEditScreen() {
               sortOrder: localMedia.length + index,
               sourceAssetId: asset.assetId,
               takenAt: await resolvePickedAssetTakenAt(asset),
-              type: asset.type === "video" ? ("video" as const) : ("photo" as const),
+              type:
+                asset.type === "video"
+                  ? ("video" as const)
+                  : ("photo" as const),
             })),
           )
         ).sort(comparePendingMediaByTime),
       });
 
-      const nextMedia = [...localMedia, ...insertedMedia].sort(compareMediaByTime);
+      const nextMedia = [...localMedia, ...insertedMedia].sort(
+        compareMediaByTime,
+      );
 
       setLocalMedia(nextMedia);
 
@@ -220,7 +225,9 @@ export default function HighlightEditScreen() {
                 title="Sort everything by default"
                 tone="soft"
                 onPress={() =>
-                  updateMedia((currentMedia) => [...currentMedia].sort(compareMediaByTime))
+                  updateMedia((currentMedia) =>
+                    [...currentMedia].sort(compareMediaByTime),
+                  )
                 }
                 disabled={isMutating || localMedia.length < 2}
                 scale={scale}
